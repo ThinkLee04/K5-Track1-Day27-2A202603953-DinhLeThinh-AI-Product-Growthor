@@ -1,49 +1,43 @@
 # Trạm 4 · Luật xử lý
 
-Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số vượt mức · **TRONG / TRÊN** bao lâu hoặc bao nhiêu khách · **VÀ** mẫu đủ lớn (khi số dễ nhiễu) · **THÌ** hành động bắt đầu bằng động từ · **KHÔNG THÌ** điều bị cấm.
+Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: NẾU chỉ số vượt mức · TRONG bao lâu · VÀ mẫu đủ lớn · THÌ hành động · KHÔNG THÌ điều bị cấm. Ngưỡng lấy từ `3-thresholds.md`. Phản xạ sai của sản phẩm B2C khi đèn đỏ là đổ thêm quảng cáo, nên vế KHÔNG THÌ của các luật dưới đây chặn nó ở nhiều chỗ.
 
-- Chọn 5 chỉ số quan trọng nhất, ưu tiên chỉ số báo sớm; mỗi chỉ số một luật. Ghi `id` ở tiêu đề luật.
-- Ngưỡng trong NẾU lấy từ `3-thresholds.md`.
-- Luật ngừng (vế THÌ bảo bạn dừng một việc đang làm): thêm `⏹` cuối tiêu đề. **Ít nhất 2 luật ⏹.**
-- Vế THÌ không dùng: xem xét, cân nhắc, đánh giá lại, theo dõi thêm.
-- Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
-- Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
+## Luật 1 · L1 ⏹
+- NẾU: L1 của một đợt thấp hơn 80% mốc ở cả hai lần đo W2 và W4 (mốc = W2 và W4 trung bình của 2 đợt liền trước)
+- TRONG: cùng một đợt, hai lần đo liên tiếp W2 và W4; một lần thấp không đủ
+- VÀ: đợt có ít nhất 1.000 người đăng ký
+- THÌ: Dừng chiến dịch quảng cáo đã tạo ra đợt đó, đóng băng ngân sách mua người dùng mới cho đến khi một đợt sau đạt W4 ≥ 80% mốc, và nhắn 20 người của đợt đó đã bỏ ghi sau W1 để hỏi lý do trong tuần đầu
+- KHÔNG THÌ: Không tăng ngân sách quảng cáo để bù số người đăng ký, và không gộp đợt xấu vào trung bình chung để che nó
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+## Luật 2 · O2
+- NẾU: O2 (chi phí AI của 10% người trả tiền dùng nặng nhất) lớn hơn 95.000đ/người/tháng
+- TRONG: 2 tuần liên tiếp, tính trên hóa đơn AI từng tuần
+- VÀ: nhóm 10% đó có ít nhất 50 người (tức ít nhất 500 người trả tiền)
+- THÌ: Giới hạn số phút ghi mỗi tháng của gói 99.000đ ở mức người đứng ở phân vị 90 hiện tại, và tách một gói "dùng nhiều" giá cao hơn cho phần vượt hạn mức
+- KHÔNG THÌ: Không tăng giá chung của gói 99.000đ cho mọi người, và không hạ chất lượng nhận giọng nói của toàn bộ người dùng để cắt chi phí
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · O3 ⏹
+- NẾU: O3 (chi phí AI gói miễn phí ÷ lãi gộp người trả tiền) lớn hơn 25%
+- TRONG: 2 tuần liên tiếp
+- VÀ: có ít nhất 1.000 người miễn phí hoạt động trong 30 ngày
+- THÌ: Dừng cho người đăng ký mới dùng 3 cuộc họp/tháng ở gói miễn phí, và giảm xuống 2 cuộc họp/tháng từ thứ Hai kế tiếp
+- KHÔNG THÌ: Không xoá hẳn gói miễn phí (kích hoạt ngày đầu phụ thuộc vào bản dùng thử), và không chạy thêm quảng cáo kéo người đăng ký để mong số người trả tiền tăng theo
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 4 · L2
+- NẾU: L2 (kích hoạt ngày đầu) thấp hơn 80% mốc (mốc = trung bình 4 tuần liền trước)
+- TRONG: 2 tuần liên tiếp
+- VÀ: mỗi tuần có ít nhất 1.000 đăng ký mới
+- THÌ: Rút gọn onboarding để người mới ghi được một biên bản thử 3 phút ngay màn hình đầu tiên, gỡ các bước nhập thông tin trước khi ghi, và đo lại L2 sau 2 tuần
+- KHÔNG THÌ: Không mua thêm lượt cài để bù số người kích hoạt, và không dùng khuyến mãi giảm giá thay cho sửa trải nghiệm đầu
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
-
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 5 · G2 ⏹
+- NẾU: G2 (hoàn vốn CAC) lớn hơn 6,67 tháng
+- TRONG: 2 tháng liên tiếp
+- VÀ: mỗi tháng có ít nhất 100 người trả tiền mới đến từ quảng cáo
+- THÌ: Dừng kênh quảng cáo có CAC cao nhất (cắt 100% ngân sách kênh đó) và chuyển ngân sách sang kênh có CAC thấp nhất
+- KHÔNG THÌ: Không giảm giá gói 99.000đ để kéo chuyển đổi (giá thấp làm lãi gộp mỗi tháng nhỏ đi nên hoàn vốn còn dài hơn), và không nới ngưỡng 6,67 tháng
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi đẩy L2 hoặc tỷ lệ dùng thử → trả tiền lên (onboarding, khuyến mãi, thay đổi gói), O1 không được vượt 29.000đ/người/tháng và O3 không được vượt 25%. Vượt thì thay đổi đó không tính là thắng và phải gỡ về bản trước.
+- Khi cắt hạn mức gói miễn phí (Luật 3), L2 không được tụt dưới 80% mốc; tụt thì trả hạn mức về 3 cuộc họp.
