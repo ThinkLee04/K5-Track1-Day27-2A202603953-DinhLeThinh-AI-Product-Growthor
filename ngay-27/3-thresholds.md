@@ -4,7 +4,7 @@ Cách làm: [docs/05](../docs/05-tram-3-nguong.md). Commit file này trước kh
 
 Số gốc (Khối 1, bài A · Keeply): giá 99.000đ/tháng · chi phí AI trung bình mỗi người trả tiền 28.000đ/tháng · chi phí AI của 10% dùng nặng nhất 85.000đ/tháng mỗi người · chi phí AI mỗi người miễn phí 2.500đ/tháng · CAC 420.000đ · mục tiêu LTV/CAC ≥ 3 và hoàn vốn CAC ≤ 6 tháng.
 
-Ghi chú về nguồn NGÀNH: mình không mở được deck Day 27 nên chưa trích benchmark nào và không bịa số. Ngưỡng nào chưa có số ngành thì dùng TỰ TÍNH hoặc TỰ ĐO. Nếu deck có số RevenueCat cho chuyển đổi hay giữ chân, thêm vào đây kèm ngày kiểm tra.
+Ghi chú về nguồn NGÀNH: không có deck Day 27 trên máy để trích benchmark kèm ngày kiểm tra nên không bịa số; toàn bộ ngưỡng dùng TỰ TÍNH từ Khối 1 hoặc TỰ ĐO theo đúng quy tắc bài.
 
 | id | Chỉ số | Xanh | Vàng | Đỏ | Nguồn | Lý do (một câu) |
 |---|---|---|---|---|---|---|

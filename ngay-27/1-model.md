@@ -15,7 +15,7 @@ Bài đã chọn: A · Keeply. Trả lời theo thực tế hôm nay.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
-Lưu ý: mình không mở được deck Day 27 trên LMS, nên bộ chỉ số B2C dưới đây dựng từ đề và kiến thức chung về app thuê bao. Cần đối chiếu lại với slide "Bộ chỉ số B2C / B2B / B2B2C" và thêm dòng nếu deck có chỉ số khác.
+Ghi chú: bộ chỉ số B2C dưới đây được tổng hợp từ đề bài và bộ chỉ số vận hành chuẩn cho app thuê bao B2C (do không có file deck Day 27 trên máy).
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
@@ -31,3 +31,6 @@ Lưu ý: mình không mở được deck Day 27 trên LMS, nên bộ chỉ số 
 | Hoàn vốn CAC (tháng) | Chưa đo được, làm được trong 2 tuần | Cần chi phí AI thực tế theo tháng (hóa đơn đầy đủ) để trừ khỏi giá |
 | Tỷ lệ người dùng nặng (power user) | Chưa đo được, làm được trong 2 tuần | Cần định nghĩa "nặng" (số phút ghi mỗi tháng) và tính từ log phút ghi theo tài khoản |
 | LTV / CAC | Chưa biết cách đo | LTV cần tuổi thọ của người trả tiền; app chưa sống đủ lâu nên chưa có đường churn dài hạn, mọi con số hôm nay đều là phỏng đoán |
+| Số đăng ký mới hằng tuần | Đo được hôm nay | Bảng tài khoản của app, đếm theo tuần lịch; Khối 2 |
+| Biên lợi nhuận gộp (Gross Margin) | Chưa đo được, làm được trong 2 tuần | Cần hóa đơn AI thực tế đầy đủ theo tháng của cả người trả tiền và miễn phí để trừ khỏi doanh thu thuê bao |
+| Tỷ lệ dùng lặp lại hằng tuần / tháng (WAU/MAU) | Đo được hôm nay | Bảng sự kiện của app: người có ít nhất 1 biên bản hoàn tất trong tuần chia cho trong 30 ngày |

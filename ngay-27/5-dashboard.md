@@ -22,10 +22,10 @@ Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). Tô màu theo đ�
 ## 5 luật (⏹ = luật ngừng)
 
 1. ⏹ NẾU L1 của một đợt <80% mốc ở cả W2 và W4 TRONG cùng một đợt VÀ đợt ≥1.000 người THÌ dừng chiến dịch quảng cáo tạo ra đợt đó, đóng băng ngân sách mua người dùng mới và nhắn 20 người bỏ ghi KHÔNG THÌ tăng ngân sách quảng cáo để bù hoặc gộp đợt xấu vào trung bình.
-2. NẾU O2 >95.000đ TRONG 2 tuần liên tiếp VÀ nhóm 10% ≥50 người THÌ giới hạn phút ghi mỗi tháng của gói 99.000đ ở mức phân vị 90 và tách gói dùng nhiều KHÔNG THÌ tăng giá chung hay hạ chất lượng nhận giọng nói của mọi người.
+2. NẾU O2 >95.000đ TRONG 2 tuần liên tiếp VÀ nhóm 10% ≥50 người THÌ áp hạn mức mềm phút ghi mỗi tháng của gói 99.000đ ở mức phân vị 90, báo trước 7 ngày và mở gói dùng nhiều trong 2 tuần KHÔNG THÌ tăng giá chung hay hạ chất lượng nhận giọng nói của mọi người.
 3. ⏹ NẾU O3 >25% TRONG 2 tuần liên tiếp VÀ ≥1.000 người miễn phí hoạt động THÌ dừng 3 cuộc họp miễn phí, giảm còn 2 cuộc họp/tháng cho người mới KHÔNG THÌ xoá hẳn gói miễn phí hay chạy thêm quảng cáo kéo người đăng ký.
 4. NẾU L2 <80% mốc 4 tuần TRONG 2 tuần liên tiếp VÀ ≥1.000 đăng ký mỗi tuần THÌ rút gọn onboarding, ghi thử 3 phút ở màn hình đầu KHÔNG THÌ mua thêm lượt cài hoặc giảm giá thay cho sửa trải nghiệm đầu.
-5. ⏹ NẾU G2 >6,67 tháng TRONG 2 tháng liên tiếp VÀ ≥100 người trả tiền mới từ quảng cáo mỗi tháng THÌ dừng kênh quảng cáo có CAC cao nhất, chuyển ngân sách sang kênh CAC thấp nhất KHÔNG THÌ giảm giá gói 99.000đ hay nới ngưỡng 6,67.
+5. ⏹ NẾU G2 >6,67 tháng TRONG 2 tháng liên tiếp VÀ ≥100 người trả tiền mới từ quảng cáo mỗi tháng THÌ dừng kênh quảng cáo có CAC cao nhất, chuyển tối đa 50% sang kênh CAC thấp nhất nếu G2 ≤6,0 tháng và giữ lại 50% KHÔNG THÌ giảm giá gói 99.000đ hay nới ngưỡng 6,67.
 
 - GUARDRAIL: Khi đẩy L2 hoặc chuyển đổi dùng thử → trả tiền, O1 không vượt 29.000đ và O3 không vượt 25%, vượt thì không tính là thắng; khi cắt hạn mức gói miễn phí, L2 không tụt dưới 80% mốc.
 - LUẬT CHẠY ĐẦU TIÊN: Luật 1. L1 của đợt 3 ĐỎ ở cả hai lần đo: W2 = 33% (74% mốc 44,5%) và W4 = 20% (56% mốc 35,5%), đều <80%. Khối 2 không ghi cỡ từng đợt; 12.000 đăng ký trong tháng chia 3 đợt thì trung bình 4.000, vượt xa mức 1.000 (cần xác minh số thật). Luật 3 chưa chạy dù O3 ≈ 52% vì chỉ có một số cuối tháng, chưa đủ 2 tuần liên tiếp.

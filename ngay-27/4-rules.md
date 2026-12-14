@@ -13,7 +13,7 @@ Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: NẾU chỉ số vư�
 - NẾU: O2 (chi phí AI của 10% người trả tiền dùng nặng nhất) lớn hơn 95.000đ/người/tháng
 - TRONG: 2 tuần liên tiếp, tính trên hóa đơn AI từng tuần
 - VÀ: nhóm 10% đó có ít nhất 50 người (tức ít nhất 500 người trả tiền)
-- THÌ: Giới hạn số phút ghi mỗi tháng của gói 99.000đ ở mức người đứng ở phân vị 90 hiện tại, và tách một gói "dùng nhiều" giá cao hơn cho phần vượt hạn mức
+- THÌ: Áp hạn mức mềm số phút ghi mỗi tháng của gói 99.000đ ở mức người đứng ở phân vị 90 hiện tại, gửi thông báo trước 7 ngày cho nhóm vượt mức, và mở gói "dùng nhiều" giá cao hơn trong 2 tuần cho phần vượt hạn mức
 - KHÔNG THÌ: Không tăng giá chung của gói 99.000đ cho mọi người, và không hạ chất lượng nhận giọng nói của toàn bộ người dùng để cắt chi phí
 
 ## Luật 3 · O3 ⏹
@@ -34,7 +34,7 @@ Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: NẾU chỉ số vư�
 - NẾU: G2 (hoàn vốn CAC) lớn hơn 6,67 tháng
 - TRONG: 2 tháng liên tiếp
 - VÀ: mỗi tháng có ít nhất 100 người trả tiền mới đến từ quảng cáo
-- THÌ: Dừng kênh quảng cáo có CAC cao nhất (cắt 100% ngân sách kênh đó) và chuyển ngân sách sang kênh có CAC thấp nhất
+- THÌ: Dừng kênh quảng cáo có CAC cao nhất (cắt 100% ngân sách kênh đó), chuyển tối đa 50% phần ngân sách đó sang kênh có CAC thấp nhất nếu kênh đó đang có G2 ≤ 6,0 tháng, và giữ lại 50% để tránh đẩy CAC biên tăng
 - KHÔNG THÌ: Không giảm giá gói 99.000đ để kéo chuyển đổi (giá thấp làm lãi gộp mỗi tháng nhỏ đi nên hoàn vốn còn dài hơn), và không nới ngưỡng 6,67 tháng
 
 ## Guardrail
